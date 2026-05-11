@@ -1,0 +1,28 @@
+<main>
+  <app-recursos-aprendizaje  />
+
+  <hr />
+
+  <app-autenticacion  />
+  <!-- @if (esAdmin()) {
+    <p>Solo los administradores verán esto</p>
+  } -->
+
+  <!-- <p *ngIf="esAdmin()">Solo los administradores verán esto</p> -->
+
+  <!-- <ng-template appAutenticacion="admin">
+      <p >Solo los administradores verán esto</p>
+  </ng-template> -->
+
+  <!-- el * genera ng-template
+   hay que pasar el valor de la directiva en string -->
+  <p *appAutenticacion="'admin'"  class="contenido-protegido admin">
+    Solo los administradores verán esto
+  </p>
+  <p *appAutenticacion="'usuario'"  class="autenticado">
+    Los usuarios regulares veran esto
+  </p>
+  <p *appAutenticacion="'invitado'"  class="no-autenticado">
+    Los invitados veran esto
+  </p>
+</main>

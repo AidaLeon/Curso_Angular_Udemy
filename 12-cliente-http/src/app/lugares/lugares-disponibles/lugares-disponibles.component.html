@@ -1,0 +1,15 @@
+<app-contenedor-lugares titulo="Lugares Disponibles">
+  @if(estaRebiendo() && !error()) {
+    <p class="texto-respaldo">Cargnado lugares disponibles...</p>
+  } 
+
+  @if(error()) {
+    <p class="texto-respaldo">{{ error() }}</p>
+  }
+
+  @if (lugares()) {
+    <app-lugares [lugares]="lugares()!" (seleccionarLugar)="alSeleccionarLugar($event)"/>
+  } @else if (lugares()?.length === 0) {
+  <p class="texto-respaldo">Desafortunadamente no se encontraron lugares.</p>
+  }
+</app-contenedor-lugares>

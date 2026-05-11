@@ -1,0 +1,20 @@
+<header>
+  <h2>Mis Tareas</h2>
+  <p>
+    <select (change)="onCambiarFiltroTareas(filtro.value)" #filtro>
+      @for (opcion of opcionesEstadoTarea; track opcion.valor) {
+          <option [value]="opcion.valor">{{opcion.texto}}</option>
+      }
+      
+    
+    </select>
+  </p>
+</header>
+
+<ul>
+  @for (tarea of tareas(); track tarea) {
+    <li>
+      <app-item-tarea [tarea]="tarea" />
+    </li>
+  }
+</ul> 

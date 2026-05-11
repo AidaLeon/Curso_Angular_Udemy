@@ -1,0 +1,23 @@
+<article
+  [class]="{
+    'estado-abierta': tarea().estado === 'ABIERTA',
+    'estado-en-progreso': tarea().estado === 'EN_PROGRESO',
+    'estado-completada': tarea().estado === 'COMPLETADA'
+  }"
+>
+  <header>
+    <h3>{{ tarea().titulo }}</h3>
+    <p>{{ estadoTarea() }}</p>
+  </header>
+  <p>{{ tarea().descripcion }}</p>
+  <form (ngSubmit)="onCambiarEstadoTarea(tarea().id, estado.value)">
+    <select #estado>
+      @for (opcion of opcionesEstadoTarea; track opcion.valor) {
+        <option [value]="opcion.valor" [selected]="tarea().estado===opcion.estadoTarea">{{opcion.texto}}</option>
+      }
+    </select>
+    <p>
+      <button>Cambiar Estado</button>
+    </p>
+  </form>
+</article> 

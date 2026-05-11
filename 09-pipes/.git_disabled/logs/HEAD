@@ -1,0 +1,4 @@
+0000000000000000000000000000000000000000 8012ce417220c7bb66c395c7e87f2b17316bd6e8 AidaLeón <aidaleon@hotmail.es> 1775036372 +0200	commit (initial): primer commit
+8012ce417220c7bb66c395c7e87f2b17316bd6e8 0000000000000000000000000000000000000000 AidaLeón <aidaleon@hotmail.es> 1775036434 +0200	Branch: renamed refs/heads/main to refs/heads/main
+8012ce417220c7bb66c395c7e87f2b17316bd6e8 8012ce417220c7bb66c395c7e87f2b17316bd6e8 AidaLeón <aidaleon@hotmail.es> 1775036434 +0200	Branch: renamed refs/heads/main to refs/heads/main
+8012ce417220c7bb66c395c7e87f2b17316bd6e8 336768addd57b01ffe15e1c71e901f8074958ee2 AidaLeón <aidaleon@hotmail.es> 1775044159 +0200	commit: feat: initialize Angular project with temperature display and custom pipe

@@ -1,0 +1,27 @@
+<div class="fondo" (click)="alCancelar()"></div>
+<dialog open>
+  <h2>Agregar Tarea</h2>
+  <!-- gestionar el envio del formulario con ngSubmit -->
+  <form (ngSubmit)="enviarTarea()">
+    <p>
+      <label for="titulo">Titulo</label>
+      <!-- ngModel se utiliza para vincular el input con la variable cada vez que tecleamos -->
+      <input type="text" id="titulo" name="titulo" placeholder="Nombre de la tarea" [(ngModel)]="tituloIngresado" />
+    </p>
+
+    <p>
+      <label for="resumen">Resumen</label>
+      <textarea id="resumen" rows="5" name="resumen" placeholder="Resumen de la tarea" [(ngModel)]="resumenIngresado"></textarea>
+    </p>
+
+    <p>
+      <label for="expira">Fecha Límite</label>
+      <input type="date" id="expira" name="expira" [(ngModel)]="fechaIngresada" />
+    </p>
+
+    <p class="acciones">
+      <button type="button" (click)="alCancelar()">Cancelar</button>
+      <button type="submit">Crear</button>
+    </p>
+  </form>
+</dialog>

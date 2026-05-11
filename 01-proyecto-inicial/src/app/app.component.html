@@ -1,0 +1,34 @@
+<app-encabezado/>
+
+<main>
+    <ul id="usuarios">
+        @for (usuario of usuarios; track usuario.id) {
+            <li>
+            <!-- <li *ngFor="let usuario of usuarios"> importariamos luego en ts  -->
+            <app-usuario 
+            [seleccionado]="usuario.id === idUsuarioSeleccionado"
+            [usuario]="usuario"
+            (seleccion)="alSeleccionarUsuario($event)" />
+            </li>
+            <!-- (seleccion) enviamos el id desde el hijo -->
+        }
+    </ul>
+
+    <!-- comprueba que no sea null o undefined -->
+    @if(usuarioSeleccionado){
+         <app-tareas [nombre]="usuarioSeleccionado.nombre" [idUsuario]="usuarioSeleccionado.id"/>
+    }@else {
+        <p id="textoCondicional">Seleccione un usuario de la lista</p>
+    }
+
+    <!-- <app-tareas ngIf="usuarioSeleccionado; else textoCondicional"
+     [nombre]="usuarioSeleccionado.nombre"/> 
+     <ng-template #textoCondicional>
+        <p id="textoCondicional">Seleccione un usuario de la lista</p>
+     </ng-template>-->
+     <!-- agregas importaciones en ts -->
+
+     
+</main>
+
+

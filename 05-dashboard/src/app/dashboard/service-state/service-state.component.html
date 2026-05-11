@@ -1,0 +1,27 @@
+
+<div [class]="{
+  estado: true,
+  'estado-online': estadoActual() === 'online',
+  'estado-offline': estadoActual() === 'offline',
+  'estado-unknown': estadoActual() === 'unknown',
+}">
+<!-- [style]="{
+  'font-size': '64px',
+  
+}"> -->
+<!--  // 'fontSize': '64px',-->
+<!-- cambiar clases de forma dinamica -->
+  @if (estadoActual() === 'online') {
+            <p>Los servidores están conectados</p>
+            <p>Todos los sistemas están operativos.</p>
+          } @else if (estadoActual() === 'offline') {
+            <p>Los servidores están desconectados</p>
+            <p>La funcionalidad debería restaurarse pronto.</p>
+          } @else {
+            <p>El estado del servidor es desconocido</p>
+            <p>Falló el reconocimiento del servidor.</p>
+          }
+</div>
+          
+
+

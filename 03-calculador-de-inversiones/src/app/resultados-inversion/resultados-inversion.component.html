@@ -1,0 +1,31 @@
+@if (!resultados() || resultados().length == 0) {
+<p class="centrar">Por favor ingresa algunos valores y presiona calcular</p>
+}@else {
+    <table>
+        <thead>
+            <tr>
+                <th>Año</th>
+                <th>Valor inversión</th>
+                <th>Interés (año)</th>
+                <th>Interés Total</th>
+                <th>Capital Invertido</th>
+            </tr>
+        </thead>
+        <tbody>
+                @for (resultado of resultados(); track resultado.anio) {
+                    <tr>
+                        <td>{{ resultado.anio }}</td>
+                        <td>{{ resultado.montoTotalInvertido | currency:"EUR" }}</td>
+                        <td>{{ resultado.interes | currency:"EUR" }}</td>
+                        <td>{{ resultado.interesTotal | currency:"EUR" }}</td>
+                        <td>{{ resultado.valorFinalAnio | currency:"EUR" }}</td>
+                    </tr>
+                }
+        </tbody>
+    </table>
+
+}
+
+
+
+

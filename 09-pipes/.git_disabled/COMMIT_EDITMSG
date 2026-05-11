@@ -1,0 +1,8 @@
+feat: initialize Angular project with temperature display and custom pipe
+
+- Add package.json with Angular dependencies and scripts
+- Include favicon and temporary icon images
+- Create app component with current and historical temperature display
+- Implement custom temperature pipe for Fahrenheit conversion
+- Set up main HTML structure and styles for the application
+- Configure TypeScript settings for the project

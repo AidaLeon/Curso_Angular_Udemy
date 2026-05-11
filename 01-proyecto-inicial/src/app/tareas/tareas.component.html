@@ -1,0 +1,26 @@
+@if (estaAgregandoTareaNueva) {
+                <app-tarea-nueva
+                [idUsuario]="idUsuario"
+                (cerrar)="alCerrarTareaNueva()"
+                />
+            }
+
+<section id="tareas">
+    <header>
+        <h2>Tareas de {{nombre}}</h2>
+        <menu>
+            <button (click)="alAgregarTarea()">Agregar tarea nueva</button>
+        </menu>
+    </header>
+
+    <ul>
+        @for (tarea of tareasSeleccionados; track tarea.id) {
+            <li>
+                <app-tarea [tarea]="tarea"/>
+            </li>
+        }
+    </ul>
+
+</section>
+
+

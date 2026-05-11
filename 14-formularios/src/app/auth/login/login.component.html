@@ -1,0 +1,26 @@
+<form #form="ngForm" (ngSubmit)="alEnviar(form)">
+  <!-- agrupa todos esos campos y expone el estado global del formulario -->
+  <h2>Iniciar Sesión</h2>
+
+  <div class="control-fila">
+    <div class="control sin-margen">
+      <label for="email">Correo Electrónico</label>
+      <input id="email" type="email" name="email" #email="ngModel" ngModel required email />
+      <!-- registra y rastrea cada campo individualmente -->
+    </div>
+
+    <div class="control sin-margen">
+      <label for="contrasena">Contraseña</label>
+      <input id="contrasena" type="password" name="contrasena" #contrasena="ngModel" ngModel required minlength="6" />
+    </div>
+
+    <button class="button">Iniciar Sesión</button>
+  </div>
+  @if (email.touched && email.invalid && email.dirty) {
+     <p class="control-error">Dirección de correo no valido</p>
+  }
+  @if (contrasena.touched && contrasena.invalid && contrasena.dirty) {
+     <p class="control-error">Contraseña no valida</p> 
+  }
+ 
+</form>

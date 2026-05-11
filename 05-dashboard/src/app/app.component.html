@@ -1,0 +1,17 @@
+<app-header></app-header>
+
+<main>
+  <div id="dashboard">
+    <app-dashboard-element [imagen]="{src: 'estado.png', alt: 'Un simbolo de estado'}" titulo="Estado del Servidor">
+      <app-service-state></app-service-state>
+    </app-dashboard-element>
+    
+    <app-dashboard-element [imagen]="{src: 'globo.png', alt: 'Un globo'}" titulo="Tráfico">
+      <app-trafic ></app-trafic>
+    </app-dashboard-element>
+    
+    <app-dashboard-element [imagen]="{src: 'lista.png', alt: 'Una lista de elementos'}" titulo="Registros de Soporte">
+      <app-support-register></app-support-register>
+    </app-dashboard-element>
+  </div>
+</main>

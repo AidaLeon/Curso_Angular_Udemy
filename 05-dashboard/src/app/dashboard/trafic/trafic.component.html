@@ -1,0 +1,11 @@
+
+        
+          <p>Últimos 7 Días</p>
+
+          <div id="grafico">
+            @for (puntoInformacion of informacionTraficoFalsa; track puntoInformacion.id) {
+              <div [style.height]="(puntoInformacion.valor / traficoMaximo) * 100 + '%'"></div>
+            }
+          </div>
+     
+

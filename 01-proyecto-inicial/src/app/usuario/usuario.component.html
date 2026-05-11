@@ -1,0 +1,12 @@
+<app-tarjeta>
+    <button 
+    [class.active]="seleccionado" 
+    (click)="alSeleccionarUsuario()">
+        <!-- [] interpolacion de propiedades de un objeto dinamico 
+            [propiedad] dentro de atributos (propiedades del DOM) -->
+        <img [src]="rutaImagen" [alt]="usuario.nombre">
+        <!-- leer valor de signals con () -->
+        <span>{{usuario.nombre}}</span>
+    </button>
+</app-tarjeta>
+
